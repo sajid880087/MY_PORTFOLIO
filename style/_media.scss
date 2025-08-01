@@ -1,0 +1,824 @@
+/* =====================================================
+   RESPONSIVE DESIGN - MOBILE FIRST APPROACH
+   ===================================================== */
+
+/* Base responsive rules */
+.about-container .left-about p{
+    padding-left: 0;
+}
+
+/* ====================
+   MOBILE DEVICES (320px - 480px)
+   ==================== */
+@media screen and (max-width: 480px) {
+    section {
+        padding: 2rem 1rem !important;
+    }
+    
+    .container {
+        padding: 1.5rem 1rem !important;
+    }
+    
+    /* Hero Section */
+    .hero-content {
+        text-align: center;
+        padding: 2rem 0;
+        
+        .profile-img-circle {
+            width: 200px !important;
+            height: 200px !important;
+            margin-bottom: 1.5rem;
+        }
+        
+        h1 {
+            font-size: 2rem !important;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+        
+        #typing-text {
+            font-size: 1.2rem !important;
+            margin-bottom: 2rem;
+        }
+        
+        .btn {
+            padding: 0.8rem 1.5rem !important;
+            font-size: 0.9rem !important;
+        }
+    }
+    
+    /* About Section */
+    .about-container {
+        grid-template-columns: 1fr !important;
+        gap: 2rem;
+        
+        .left-about {
+            text-align: center;
+            padding-right: 0;
+            
+            .about-img img {
+                width: 250px !important;
+                height: 250px !important;
+            }
+            
+            .personal-info {
+                margin-top: 2rem;
+                
+                .info-list {
+                    .info-row {
+                        flex-direction: column;
+                        align-items: flex-start;
+                        margin-bottom: 1rem;
+                        padding: 0.8rem;
+                        
+                        i {
+                            margin-bottom: 0.5rem;
+                            margin-right: 0;
+                        }
+                    }
+                }
+            }
+        }
+        
+        .right-about {
+            .about-stats {
+                grid-template-columns: 1fr !important;
+                gap: 1rem;
+                margin: 2rem 0;
+                
+                .stat-item {
+                    text-align: center;
+                    padding: 1.5rem;
+                    
+                    .stat-number {
+                        font-size: 2rem !important;
+                    }
+                }
+            }
+            
+            .hobbies-grid {
+                grid-template-columns: 1fr !important;
+                gap: 1rem;
+                
+                .hobby-item {
+                    padding: 1rem;
+                    text-align: center;
+                    
+                    i {
+                        font-size: 2rem;
+                        margin-bottom: 0.5rem;
+                    }
+                }
+            }
+            
+            .interests-grid {
+                grid-template-columns: 1fr !important;
+                gap: 0.8rem;
+                
+                .interest-item {
+                    padding: 1rem;
+                    text-align: center;
+                }
+            }
+        }
+    }
+    
+    /* Projects Section */
+    .project-container {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem;
+        
+        .project-card {
+            padding: 1.5rem;
+            
+            .project-icon i {
+                font-size: 2.5rem !important;
+            }
+            
+            h3 {
+                font-size: 1.3rem !important;
+                margin: 1rem 0;
+            }
+            
+            p {
+                font-size: 0.9rem;
+                line-height: 1.5;
+            }
+        }
+    }
+    
+    /* Certificates Section */
+    .certificates-container {
+        .certificate-item {
+            flex-direction: column;
+            text-align: center;
+            padding: 1.5rem;
+            gap: 1rem;
+            
+            .certificate-icon {
+                margin-bottom: 1rem;
+            }
+            
+            .certificate-content {
+                h4 {
+                    font-size: 1.2rem;
+                }
+            }
+        }
+    }
+    
+    /* Navigation Controls */
+    .controls {
+        bottom: 1rem !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        flex-direction: row !important;
+        background: var(--color-grey-5);
+        padding: 0.5rem;
+        border-radius: 25px;
+        
+        .control {
+            margin: 0 0.5rem !important;
+            padding: 0.8rem !important;
+            
+            i {
+                font-size: 1rem;
+            }
+        }
+    }
+    
+    /* Typography */
+    .main-title h2 {
+        font-size: 2rem !important;
+        
+        span {
+            font-size: 2rem !important;
+        }
+        
+        .bg-text {
+            font-size: 2.5rem !important;
+            opacity: 0.3;
+        }
+    }
+}
+
+/* ====================
+   MOBILE DEVICES (481px - 600px)
+   ==================== */
+@media screen and (min-width: 481px) and (max-width: 600px) {
+    section {
+        padding: 2rem 1.5rem !important;
+    }
+    
+    .hero-content {
+        .profile-img-circle {
+            width: 250px !important;
+            height: 250px !important;
+        }
+        
+        h1 {
+            font-size: 2.5rem !important;
+        }
+        
+        #typing-text {
+            font-size: 1.4rem !important;
+        }
+    }
+    
+    .about-container {
+        .right-about .about-stats {
+            grid-template-columns: repeat(2, 1fr) !important;
+        }
+        
+        .right-about .hobbies-grid {
+            grid-template-columns: repeat(2, 1fr) !important;
+        }
+        
+        .right-about .interests-grid {
+            grid-template-columns: repeat(2, 1fr) !important;
+        }
+    }
+    
+    .project-container {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* Original 600px breakpoint - Enhanced */
+@media screen and (max-width: 600px) {
+    header{
+        padding: 0 !important;
+    }
+    .theme-btn{
+        width: 50px;
+        height: 50px;
+    }
+    .header-content{
+        grid-template-columns: repeat(1, 1fr);
+        padding-bottom: 6rem;
+    }
+
+    .left-header{
+        .h-shape{
+            display: none;
+        }
+    }
+    .right-header{
+        grid-row: 1;
+        padding-right: 0rem !important;
+        width: 90%;
+        margin: 0 auto;
+        .name{
+            font-size: 2.5rem !important;
+            text-align: center;
+            padding-top: 3rem;
+        }
+    }
+    .header-content .left-header .image{
+        margin: 0 auto;
+        width: 90%;
+    }
+
+    .controls{
+        top: auto;
+        bottom: 0;
+        flex-direction: row;
+        justify-content: center;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 100%;
+        background-color: var(--color-grey-5);
+        .control{
+            margin: 1rem .3rem;
+        }
+    }
+
+    .about-container{
+        grid-template-columns: repeat(1, 1fr);
+        .right-about{
+            grid-template-columns: repeat(1, 1fr);
+            padding-top: 2.5rem;
+        }
+        .left-about{
+            padding-right: 0;
+            p{
+                padding-left: 0;
+            }
+        }
+    }
+
+    .timeline{
+        grid-template-columns: repeat(1, 1fr);
+        padding-bottom: 6rem;
+    }
+
+    .container{
+        padding: 2rem 2.5rem !important;
+    }
+
+    .about-stats{
+        .progress-bars{
+            grid-template-columns: repeat(1, 1fr);
+        }
+    }
+
+    .portfolios{
+        grid-template-columns: repeat(1, 1fr);
+        padding-bottom: 6rem;
+        margin-top: 1rem;
+    }
+
+    .blogs{
+        grid-template-columns: repeat(1, 1fr);
+        padding-bottom: 6rem;
+    }
+
+    .contact-content-con{
+        flex-direction: column;
+        .right-contact{
+            margin-left: 0;
+            margin-top: 2.5rem;
+        }
+        
+    }
+    .contact-content-con .right-contact .i-c-2{
+        flex-direction: column;
+    }
+    .contact-content-con .right-contact .i-c-2 :last-child{
+        margin-left: 0;
+        margin-top: 1.5rem;
+    }
+
+    .contact-content-con .right-contact{
+        margin-bottom: 6rem;
+    }
+
+    .contact-item{
+        flex-direction: column;
+        margin: 1rem 0;
+        p{
+            font-size: 15px;
+            color: var(--color-grey-2);
+        }
+        span{
+            font-size: 15px;
+        }
+        .icon{
+            grid-template-columns: 25px 1fr;
+        }
+    }
+
+    .main-title{
+        h2{
+            font-size: 2rem;
+            span{
+                font-size: 2.3rem;
+            }
+            .bg-text{
+                font-size: 2.3rem;
+            }
+        }
+    }
+}
+
+@media screen and (max-width:1432px){
+    .container{
+        padding: 7rem 11rem;
+    }
+
+    .contact-content-con{
+        flex-direction: column;
+        .right-contact{
+            margin-left: 0;
+            margin-top: 2.5rem;
+        }
+        
+    }
+    .contact-content-con .right-contact .i-c-2{
+        flex-direction: column;
+    }
+    .contact-content-con .right-contact .i-c-2 :last-child{
+        margin-left: 0;
+        margin-top: 1.5rem;
+    }
+
+    .contact-content-con .right-contact{
+        margin-bottom: 6rem;
+    }
+
+    .main-title{
+        h2{
+            .bg-text{
+                font-size: 5.5rem;
+            }
+        }
+    }
+    
+}
+
+
+
+
+@media screen and (max-width:1250px){
+    .blogs{
+        grid-template-columns: repeat(2, 1fr);
+        margin-top: 6rem;
+    }
+    .portfolios{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .header-content .right-header{
+        padding-right: 9rem;
+    }
+
+}
+/* ====================
+   TABLET PORTRAIT (601px - 768px)
+   ==================== */
+@media screen and (min-width: 601px) and (max-width: 768px) {
+    section {
+        padding: 3rem 2rem !important;
+    }
+    
+    .hero-content {
+        .profile-img-circle {
+            width: 280px !important;
+            height: 280px !important;
+        }
+        
+        h1 {
+            font-size: 3rem !important;
+        }
+        
+        #typing-text {
+            font-size: 1.6rem !important;
+        }
+    }
+    
+    .about-container {
+        .right-about .about-stats {
+            grid-template-columns: repeat(3, 1fr) !important;
+        }
+        
+        .right-about .hobbies-grid {
+            grid-template-columns: repeat(2, 1fr) !important;
+        }
+        
+        .right-about .interests-grid {
+            grid-template-columns: repeat(3, 1fr) !important;
+        }
+    }
+    
+    .project-container {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 2rem;
+    }
+}
+
+/* ====================
+   TABLET LANDSCAPE (769px - 1024px)
+   ==================== */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+    section {
+        padding: 3rem 4rem !important;
+    }
+    
+    .hero-content {
+        .profile-img-circle {
+            width: 320px !important;
+            height: 320px !important;
+        }
+        
+        h1 {
+            font-size: 3.5rem !important;
+        }
+        
+        #typing-text {
+            font-size: 1.8rem !important;
+        }
+    }
+    
+    .about-container {
+        grid-template-columns: 1fr 1.2fr;
+        gap: 3rem;
+        
+        .right-about .about-stats {
+            grid-template-columns: repeat(3, 1fr) !important;
+        }
+        
+        .right-about .hobbies-grid {
+            grid-template-columns: repeat(2, 1fr) !important;
+        }
+        
+        .right-about .interests-grid {
+            grid-template-columns: repeat(3, 1fr) !important;
+        }
+    }
+    
+    .project-container {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 2.5rem;
+    }
+    
+    .certificates-container {
+        .certificate-item {
+            flex-direction: row;
+            gap: 2rem;
+        }
+    }
+}
+
+/* ====================
+   ORIGINAL BREAKPOINTS - ENHANCED
+   ==================== */
+@media screen and (max-width:660px){
+    .blogs{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .portfolios{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    
+    /* Enhanced for better mobile experience */
+    .project-container {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem;
+        
+        .project-card {
+            transform: none !important;
+            transition: all 0.3s ease;
+            
+            &:hover {
+                transform: translateY(-5px) !important;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            }
+        }
+    }
+}
+
+@media screen and (max-width:700px){
+    .container{
+        padding: 7rem 3rem;
+    }
+    .about-stats .progress-bars{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .about-container .right-about{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .timeline{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .main-title{
+        h2{
+            font-size: 3rem;
+            span{
+                font-size: 3rem;
+            }
+            .bg-text{
+                font-size: 4rem;
+            }
+        }
+    }
+    
+    /* Enhanced mobile navigation */
+    .controls {
+        position: fixed !important;
+        bottom: 1rem !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        flex-direction: row !important;
+        background: rgba(42, 46, 53, 0.95) !important;
+        backdrop-filter: blur(10px);
+        border-radius: 30px;
+        padding: 0.8rem 1rem;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        border: 1px solid rgba(255,255,255,0.1);
+        
+        .control {
+            margin: 0 0.3rem !important;
+            padding: 0.8rem !important;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+            
+            &:hover, &.active-btn {
+                background: var(--color-secondary) !important;
+                transform: scale(1.1);
+            }
+            
+            i {
+                font-size: 1.1rem;
+            }
+        }
+    }
+}
+
+@media screen and (max-width:970px){
+    .container{
+        padding: 7rem 6rem;
+    }
+    .about-container .left-about{
+        padding-right: 0rem;
+    }
+    .header-content{
+        grid-template-columns: repeat(1, 1fr);
+        padding-bottom: 6rem;
+    }
+
+    .left-header{
+        .h-shape{
+            display: none;
+        }
+        .image{
+            width: 90% !important;
+            margin: 0 auto !important;
+            
+        }
+    }
+    .right-header{
+        grid-row: 1;
+        padding-right: 0rem !important;
+        width: 90%;
+        margin: 0 auto;
+        .name{
+            font-size: 2.5rem !important;
+            text-align: center;
+            padding-top: 3rem;
+        }
+    }
+}
+
+@media screen and (max-width:1070px){
+    .about-container{
+        grid-template-columns: repeat(1, 1fr);
+        .right-about{
+            padding-top: 2.5rem;
+        }
+    }
+    .main-title{
+        h2{
+            font-size: 4rem;
+            span{
+                font-size: 4rem;
+            }
+            .bg-text{
+                font-size: 4.5rem;
+            }
+        }
+    }
+}
+
+/* ====================
+   DESKTOP AND LARGE SCREENS (1025px+)
+   ==================== */
+@media screen and (min-width: 1025px) {
+    /* Ensure optimal desktop experience */
+    .hero-content {
+        .profile-img-circle {
+            width: 400px;
+            height: 400px;
+            transition: transform 0.3s ease;
+            
+            &:hover {
+                transform: scale(1.05);
+            }
+        }
+        
+        h1 {
+            font-size: 4rem;
+        }
+        
+        #typing-text {
+            font-size: 2rem;
+        }
+    }
+    
+    .about-container {
+        grid-template-columns: 1fr 1.5fr;
+        gap: 4rem;
+        
+        .right-about .about-stats {
+            grid-template-columns: repeat(3, 1fr);
+        }
+        
+        .right-about .hobbies-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        
+        .right-about .interests-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+    
+    .project-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3rem;
+    }
+    
+    .certificates-container {
+        .certificate-item {
+            flex-direction: row;
+            gap: 3rem;
+            align-items: center;
+        }
+    }
+}
+
+/* ====================
+   ULTRA-WIDE SCREENS (1400px+)
+   ==================== */
+@media screen and (min-width: 1400px) {
+    section {
+        padding: 3rem 8rem !important;
+    }
+    
+    .project-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .main-title h2 {
+        font-size: 6rem;
+        
+        span {
+            font-size: 6rem;
+        }
+        
+        .bg-text {
+            font-size: 8rem;
+        }
+    }
+}
+
+/* ====================
+   TOUCH DEVICE OPTIMIZATIONS
+   ==================== */
+@media (hover: none) and (pointer: coarse) {
+    /* Optimize for touch devices */
+    .btn, .project-link, .view-cert-btn {
+        min-height: 44px;
+        padding: 1rem 2rem;
+        touch-action: manipulation;
+    }
+    
+    .control {
+        min-width: 44px;
+        min-height: 44px;
+        touch-action: manipulation;
+    }
+    
+    .project-card, .certificate-item {
+        touch-action: manipulation;
+        
+        &:hover {
+            transform: none;
+        }
+        
+        &:active {
+            transform: scale(0.98);
+        }
+    }
+}
+
+/* ====================
+   PRINT STYLES
+   ==================== */
+@media print {
+    .controls, .btn, .project-link, .view-cert-btn {
+        display: none !important;
+    }
+    
+    section {
+        page-break-inside: avoid;
+        padding: 2rem !important;
+    }
+    
+    .hero-content, .about-container, .project-container {
+        color: #000 !important;
+        background: #fff !important;
+    }
+}
+
+/* ====================
+   ACCESSIBILITY & MOTION
+   ==================== */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .project-card, .certificate-item, .stat-item {
+        border: 2px solid currentColor;
+    }
+    
+    .btn, .project-link {
+        border: 2px solid currentColor;
+        background-color: transparent;
+    }
+}
